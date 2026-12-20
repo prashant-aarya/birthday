@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Seenu ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Great+Vibes&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+<canvas id="confetti"></canvas>
+<div id="floaters"></div>
+
+<!-- 2. OPENING -->
+<section id="intro">
+  <h1 class="script">Hey Seenu! ❤️</h1>
+  <p class="sub">Someone special has a little surprise for you...</p>
+  <div class="gift-wrap" id="gift" role="button" tabindex="0" aria-label="Open the gift">
+    <div class="glow"></div>
+    <div class="gift"><div class="lid"><i></i></div><div class="box"><i></i></div></div>
+  </div>
+  <button class="btn" id="openBtn">Open Your Surprise 🎁</button>
+</section>
+
+<main id="main">
+<!-- 3. HERO -->
+<section id="hero" class="pad center">
+  <h1 class="hero-title"><span id="typed"></span><span class="caret">|</span></h1>
+  <p class="script big pink">To the sweetest girl, Seenu! 💗</p>
+  <p class="hint">scroll down ↓ &nbsp; (tap the floating hearts 💗)</p>
+</section>
+
+<!-- 4. CAKE -->
+<section id="cake-sec" class="pad center reveal">
+  <h2 class="script big">Make a Wish, Seenu! ✨</h2>
+  <div class="cake" id="cake">
+    <div class="candles"><span class="candle"><b class="flame"></b></span><span class="candle"><b class="flame"></b></span><span class="candle"><b class="flame"></b></span></div>
+    <div class="layer l1"><em>🍫</em><em>🍓</em><em>🍫</em></div>
+    <div class="layer l2"><em>🍒</em><em>🍫</em><em>🍒</em></div>
+    <div class="layer l3"></div>
+    <div class="plate"></div>
+  </div>
+  <button class="btn" id="blowBtn">Blow the Candles 🎂</button>
+  <p class="wish" id="wishMsg">May all your beautiful wishes come true! ❤️</p>
+</section>
+
+<!-- 5. CHOCOLATE -->
+<section id="choc" class="pad center">
+  <h2 class="script big reveal">A Little Chocolate Happiness For You 🍫</h2>
+  <p class="lead reveal">Life is sweeter with chocolates, and your birthday deserves unlimited sweetness!</p>
+  <div class="choc-grid">
+    <figure class="choc reveal" data-msg="Break time = Seenu time! 🍫"><img src="assets/chocolates/kitkat-minis.jpg" alt="KitKat Minis" loading="lazy"><figcaption>KitKat Minis</figcaption></figure>
+    <figure class="choc reveal" data-msg="Have a break, have a KitKat! ✨"><img src="assets/chocolates/kitkat.jpg" alt="KitKat bars" loading="lazy"><figcaption>KitKat</figcaption></figure>
+    <figure class="choc reveal" data-msg="Surprise inside, just like you! 🥚"><img src="assets/kinder-joy/kinder.jpg" alt="Kinder Joy" loading="lazy"><figcaption>Kinder Joy</figcaption></figure>
+    <figure class="choc reveal" data-msg="Sunshine for the sweetest girl! 🌻"><img src="assets/decorations/sunflower.jpg" alt="Sunflower" loading="lazy"><figcaption>Sunshine</figcaption></figure>
+  </div>
+</section>
+
+<!-- 6. TEDDY -->
+<section id="teddy" class="pad center">
+  <h2 class="script big reveal">Sending You A Big Teddy Hug! 🧸</h2>
+  <p class="lead reveal">If I could send you a thousand hugs today, I would send them all!</p>
+  <div class="teddies">
+    <!-- To use your own teddy images: replace the emoji inside .ted with <img src="assets/teddy/yourfile.png"> -->
+    <div class="ted t1" title="Click me!"><span>🧸</span><b>💗</b></div>
+    <div class="ted t2" title="Click me!"><span>🧸</span><b>👋</b></div>
+    <div class="ted t3" title="Click me!"><span>🧸</span><b>🍫</b></div>
+  </div>
+</section>
+
+<!-- 7. GALLERY -->
+<section id="gallery" class="pad center">
+  <h2 class="script big reveal">Beautiful Memories &amp; Beautiful You 💗</h2>
+  <div class="masonry">
+    <figure class="reveal"><img src="assets/photos/childhood.jpg" alt="Little Seenu" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/mountain.jpg" alt="Mountains" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/pink.jpg" alt="In pink" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/fort.jpg" alt="At the fort" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/xmas.jpg" alt="Decorating the tree" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/hallway.jpg" alt="Hallway" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/swing.jpg" alt="On the swing" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/ghat.jpg" alt="At the ghat" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/cake.jpg" alt="Birthday cake" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/lobby.jpg" alt="Lobby" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/bench.jpg" alt="On the bench" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/plant.jpg" alt="Planting a tree" loading="lazy"></figure>
+    <figure class="reveal"><img src="assets/photos/saree.jpg" alt="In a saree" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- 8. MESSAGES -->
+<section id="letters" class="pad center">
+  <h2 class="script big reveal">Special Birthday Messages 💌</h2>
+  <article class="letter reveal">
+    <p class="script">Dear Seenu,</p>
+    <p>I hope your birthday is filled with endless smiles, beautiful surprises, lots of chocolates, and countless reasons to be happy.</p>
+    <p>Keep smiling, keep shining, and always stay the wonderful person you are.</p>
+    <p>May this new chapter of your life bring you happiness, success, love, and everything your heart wishes for.</p>
+    <p>You deserve all the beautiful things in this world.</p>
+    <p class="script sign">Happy Birthday, Nancy! ❤️</p>
+  </article>
+  <button class="btn" id="moreBtn">Read A Little More 💌</button>
+  <div class="more" id="more">
+    <article class="letter small"><p>Thank you for being such a bright part of everyone's days. Your kindness and your smile make people feel at home. 🌸</p></article>
+    <article class="letter small"><p>I hope this year gives you adventures, quiet mountain mornings, and far more happy photos than you can fit in a gallery. 🏔️</p></article>
+    <article class="letter small"><p>Whenever things get busy, remember to pause, grab a KitKat, and be proud of how far you've come. 🍫</p></article>
+  </div>
+</section>
+
+<!-- 10. FINAL -->
+<section id="final" class="pad center">
+  <h2 class="glow-text">Once Again, Happy Birthday Seenu! ❤️</h2>
+  <p class="lead">Keep smiling, keep shining, and never stop being amazing.</p>
+  <div class="final-row"><span>🧸</span><span>🎂</span><span>🍫</span><span>🎈</span><span>🧸</span></div>
+  <button class="btn" id="againBtn">Celebrate Again! 🎉</button>
+</section>
+</main>
+
+<div id="lightbox" aria-hidden="true">
+  <button class="lb-x" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" aria-label="Previous">‹</button>
+  <img alt="">
+  <button class="lb-nav lb-next" aria-label="Next">›</button>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
